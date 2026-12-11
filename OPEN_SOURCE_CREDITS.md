@@ -1,7 +1,8 @@
 # Open-Source Software Credits & Licensing Notice — NB EasyOS
 
 **@2026 NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)**  
-Public Release Hub: https://github.com/nunkunstudio-ux/nb-easyos-releases
+Public Release Hub: https://github.com/nunkunstudio-ux/nb-easyos-releases  
+Official Contact: `nunkun.studio@gmail.com` • `nunta@lpru.ac.th` • `nunta2015@icloud.com`
 
 NB EasyOS is an AI-native desktop operating system distribution built atop the **Debian GNU/Linux** ecosystem and free/open-source software (FOSS). We gratefully acknowledge the upstream projects and maintainers whose work makes this distribution possible.
 
