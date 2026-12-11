@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NB EasyOS — ระบบปฏิบัติการ AI-Native สัญชาติไทย บนฐาน Debian GNU/Linux</title>
+  <meta name="description" content="NB EasyOS โดย NB Studio: ระบบปฏิบัติการภาษาไทยเบาลื่น ฟรีถูกลิขสิทธิ์ 100% รองรับคอมเก่า 32-bit ถึง Mini PC รัน Local AI ออฟไลน์ พร้อมชุด Easy PWA Suite">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="NB EasyOS Logo" class="brand-logo">
+        <span class="brand-text">NB EasyOS</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features" data-th="จุดเด่น" data-en="Features">จุดเด่น</a>
+        <a href="#downloads" data-th="ดาวน์โหลด" data-en="Downloads">ดาวน์โหลด</a>
+        <a href="#easy-suite" data-th="ชุด Easy PWA" data-en="Easy Suite">ชุด Easy PWA</a>
+        <a href="#commercial" data-th="โรงเรียน &amp; OEM" data-en="Enterprise &amp; OEM">โรงเรียน &amp; OEM</a>
+        <a href="#credits" data-th="Open-Source" data-en="Credits">Open-Source</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="btn-ghost" title="Switch TH / EN">🌐 EN</button>
+        <a href="#downloads" class="btn-primary-sm" data-th="ดาวน์โหลดฟรี" data-en="Free Download">ดาวน์โหลดฟรี</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="hero-bg" id="hero-bg" style="background-image: url('assets/hero-aurora.jpg');"></div>
+    <div class="hero-scrim"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="release-pill">
+          <span class="pulse-dot"></span>
+          <span id="live-version-badge" data-th="เวอร์ชันล่าสุด: v1.0.4 (OTA Ready) • Powered by Debian 12" data-en="Latest: v1.0.4 (OTA Ready) • Powered by Debian 12">เวอร์ชันล่าสุด: v1.0.4 (OTA Ready) • Powered by Debian 12</span>
+        </div>
+        <h1>
+          <span data-th="ระบบปฏิบัติการ AI-Native" data-en="AI-Native OS Built for">ระบบปฏิบัติการ AI-Native</span><br>
+          <span class="grad-text" data-th="สำหรับคนไทยและห้องเรียนยุคใหม่" data-en="Everyone & Modern Classrooms">สำหรับคนไทยและห้องเรียนยุคใหม่</span>
+        </h1>
+        <p class="hero-sub" data-th="เปลี่ยนคอมเก่า 32-bit, MacBook เดิม หรือ Mini PC รุ่นใหม่ให้ลื่นไหลทันที ถูกลิขสิทธิ์ 100% ครบทั้ง EasyMail, LINE PC, ชุดแอปตระกูล Easy และ Local AI (Ollama) ไม่ต้องพิมพ์คำสั่ง Terminal" data-en="Revive legacy 32-bit PCs, Intel MacBooks, or unlock full Local AI (Ollama) on modern Mini PCs. 100% legal, Thai-ready, zero-terminal setup with EasyMail, LINE PC & the Easy PWA Suite.">
+          เปลี่ยนคอมเก่า 32-bit, MacBook เดิม หรือ Mini PC รุ่นใหม่ให้ลื่นไหลทันที ถูกลิขสิทธิ์ 100% ครบทั้ง EasyMail, LINE PC, ชุดแอปตระกูล Easy และ Local AI (Ollama) ไม่ต้องพิมพ์คำสั่ง Terminal
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#downloads" class="btn-primary" data-th="⬇️ ดาวน์โหลด NB EasyOS ฟรี" data-en="⬇️ Download NB EasyOS Free">⬇️ ดาวน์โหลด NB EasyOS ฟรี</a>
+          <a href="#easy-suite" class="btn-secondary" data-th="✨ ทดลองใช้ Easy PWA Suite" data-en="✨ Explore Easy PWA Suite">✨ ทดลองใช้ Easy PWA Suite</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <strong>32-bit &amp; 64-bit</strong>
+            <span data-th="รันได้แม้ RAM 2 GB" data-en="Runs from 2 GB RAM">รันได้แม้ RAM 2 GB</span>
+          </div>
+          <div class="stat-chip">
+            <strong>Local AI + Hybrid</strong>
+            <span data-th="Ollama ออฟไลน์ + Gemini" data-en="Offline Ollama + Gemini">Ollama ออฟไลน์ + Gemini</span>
+          </div>
+          <div class="stat-chip">
+            <strong>EasyMail + LINE PC</strong>
+            <span data-th="ติดตั้ง &amp; ใช้งาน 1 คลิก" data-en="1-Click Setup &amp; Launch">ติดตั้ง &amp; ใช้งาน 1 คลิก</span>
+          </div>
+          <div class="stat-chip">
+            <strong>Zero-Terminal</strong>
+            <span data-th="อัปเดต &amp; Restore GUI" data-en="GUI OTA &amp; Time Machine">อัปเดต &amp; Restore GUI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Preview Card -->
+      <div class="hero-preview-wrap">
+        <div class="preview-card glass-panel">
+          <div class="preview-topbar">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="preview-title">NB EasyOS Desktop • Live Watercolor Theme</span>
+            <span class="badge-mini">100% FOSS Base</span>
+          </div>
+          <div class="preview-stage" id="preview-stage" style="background-image: url('assets/hero-aurora.jpg');">
+            <div class="preview-dock">
+              <div class="dock-pill">🏠 Home</div>
+              <div class="dock-pill">✉️ EasyMail</div>
+              <div class="dock-pill">✨ EasyAI</div>
+              <div class="dock-pill">🛍️ App Store</div>
+              <div class="dock-pill">💬 LINE PC</div>
+            </div>
+            <div class="preview-watermark">NB EasyOS • @2026 NB Studio</div>
+          </div>
+          <div class="preview-switcher">
+            <span data-th="สลับธีมภาพวาดสีน้ำ:" data-en="Switch Watercolor Theme:">สลับธีมภาพวาดสีน้ำ:</span>
+            <div class="swatch-row">
+              <button type="button" class="swatch-btn active" data-wp="assets/hero-aurora.jpg" data-th="ออโรรา" data-en="Aurora">ออโรรา</button>
+              <button type="button" class="swatch-btn" data-wp="assets/wp-mountain.jpg" data-th="ภูเขา" data-en="Mountain">ภูเขา</button>
+              <button type="button" class="swatch-btn" data-wp="assets/wp-ocean.jpg" data-th="ทะเล &amp; ฟ้า" data-en="Ocean">ทะเล &amp; ฟ้า</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Core Feature Cards -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-th="ออกแบบเพื่อใช้งานจริงในประเทศไทย" data-en="BUILT FOR REAL WORK &amp; LEARNING">ออกแบบเพื่อใช้งานจริงในประเทศไทย</span>
+        <h2 data-th="ครบเครื่องในระบบเดียว — ตั้งแต่โน้ตบุ๊กเก่าถึงเครื่อง AI องค์กร" data-en="One Unified OS — From Legacy PCs to Offline AI Workstations">ครบเครื่องในระบบเดียว — ตั้งแต่โน้ตบุ๊กเก่าถึงเครื่อง AI องค์กร</h2>
+      </div>
+      <div class="cards-grid cols-3">
+        <article class="card glass-panel">
+          <div class="card-icon">🚀</div>
+          <h3 data-th="ชุบชีวิตคอมเก่า 32-bit &amp; MacBook" data-en="Revive Legacy 32-bit PCs &amp; Macs">ชุบชีวิตคอมเก่า 32-bit &amp; MacBook</h3>
+          <p data-th="รองรับสถาปัตยกรรม i386 PAE และ amd64 ใช้ ZRAM + EarlyOOM กิน RAM น้อยมาก พร้อม Driver Manager กดติดตั้ง Wi-Fi Broadcom, NVIDIA และเคอร์เนลใหม่ได้ในคลิกเดียว" data-en="Supports both i386 PAE and amd64 with ZRAM + EarlyOOM. Built-in 1-click Driver Manager handles MacBook Broadcom Wi-Fi, NVIDIA, and backports kernels.">
+            รองรับสถาปัตยกรรม i386 PAE และ amd64 ใช้ ZRAM + EarlyOOM กิน RAM น้อยมาก พร้อม Driver Manager กดติดตั้ง Wi-Fi Broadcom, NVIDIA และเคอร์เนลใหม่ได้ในคลิกเดียว
+          </p>
+        </article>
+        <article class="card glass-panel">
+          <div class="card-icon">✨</div>
+          <h3 data-th="EasyAI Hybrid &amp; Local Ollama" data-en="EasyAI Hybrid &amp; Local Ollama">EasyAI Hybrid &amp; Local Ollama</h3>
+          <p data-th="เรียกผู้ช่วย AI ได้ทุกที่ด้วย Super+Space เลือกรันโมเดล Ollama ในเครื่อง (ออฟไลน์ 100% ข้อมูลไม่รั่วไหล) หรือเชื่อม Gemini API พร้อมแยกข้อความ PDF และวิเคราะห์สุขภาพเครื่อง" data-en="Summon AI anywhere via Super+Space. Switch between 100% offline Local Ollama LLMs and cloud Gemini API, plus instant PDF extraction &amp; diagnostics.">
+            เรียกผู้ช่วย AI ได้ทุกที่ด้วย Super+Space เลือกรันโมเดล Ollama ในเครื่อง (ออฟไลน์ 100% ข้อมูลไม่รั่วไหล) หรือเชื่อม Gemini API พร้อมแยกข้อความ PDF และวิเคราะห์สุขภาพเครื่อง
+          </p>
+        </article>
+        <article class="card glass-panel">
+          <div class="card-icon">🛍️</div>
+          <h3 data-th="App Store ภาษาไทย &amp; LINE PC" data-en="Thai App Store &amp; 1-Click LINE PC">App Store ภาษาไทย &amp; LINE PC</h3>
+          <p data-th="ติดตั้ง ONLYOFFICE, Zoom, VS Code, Chrome ผ่าน Official .deb ความเร็วสูง พร้อมตัวช่วย LINE PC ที่มีระบบฟอนต์ไทย, เซ็น DLL แก้ Security Error และเปิดใช้งานตรงไม่ต้องลงซ้ำ" data-en="Install ONLYOFFICE, Zoom, VS Code, and Chrome via fast Official .deb downloads with live speed indicators, plus automated 1-click LINE PC setup &amp; tray cleanup.">
+            ติดตั้ง ONLYOFFICE, Zoom, VS Code, Chrome ผ่าน Official .deb ความเร็วสูง พร้อมตัวช่วย LINE PC ที่มีระบบฟอนต์ไทย, เซ็น DLL แก้ Security Error และเปิดใช้งานตรงไม่ต้องลงซ้ำ
+          </p>
+        </article>
+        <article class="card glass-panel">
+          <div class="card-icon">🛡️</div>
+          <h3 data-th="โหมดผู้สูงอายุ + โล่กันสแกมเมอร์" data-en="Senior Mode + Anti-Scam Shield">โหมดผู้สูงอายุ + โล่กันสแกมเมอร์</h3>
+          <p data-th="สลับเป็นหน้าจอ 6 ปุ่มใหญ่พิเศษในคลิกเดียวสำหรับผู้สูงอายุ พร้อมระบบบล็อกโดเมนมิจฉาชีพและเว็บอันตรายระดับ DNS ช่วยให้ครอบครัวใช้งานได้อย่างสบายใจ" data-en="One-click oversized 6-button interface tailored for seniors, paired with DNS-level malware and scam domain protection.">
+            สลับเป็นหน้าจอ 6 ปุ่มใหญ่พิเศษในคลิกเดียวสำหรับผู้สูงอายุ พร้อมระบบบล็อกโดเมนมิจฉาชีพและเว็บอันตรายระดับ DNS ช่วยให้ครอบครัวใช้งานได้อย่างสบายใจ
+          </p>
+        </article>
+        <article class="card glass-panel">
+          <div class="card-icon">🏫</div>
+          <h3 data-th="ศูนย์ควบคุมห้องเรียน &amp; PXE Boot" data-en="Classroom Control &amp; PXE Boot">ศูนย์ควบคุมห้องเรียน &amp; PXE Boot</h3>
+          <p data-th="ครบทั้ง EasyFreeze แช่แข็งเครื่อง, โหมดห้องสอบ Kiosk กันสลับหน้าต่าง, Classroom LAN Hub ส่งงานผ่าน Wi-Fi และ PXE Netboot ติดตั้งทั้งห้องแล็บพร้อมกัน" data-en="Includes EasyFreeze deep-freeze, kiosk exam lock, Classroom LAN assignment hub, and PXE Netboot mass deployment across entire labs.">
+            ครบทั้ง EasyFreeze แช่แข็งเครื่อง, โหมดห้องสอบ Kiosk กันสลับหน้าต่าง, Classroom LAN Hub ส่งงานผ่าน Wi-Fi และ PXE Netboot ติดตั้งทั้งห้องแล็บพร้อมกัน
+          </p>
+        </article>
+        <article class="card glass-panel">
+          <div class="card-icon">🔄</div>
+          <h3 data-th="อัปเดต OTA 1 คลิก &amp; Time Machine" data-en="1-Click OTA &amp; System Restore">อัปเดต OTA 1 คลิก &amp; Time Machine</h3>
+          <p data-th="อัปเดตแพ็กเกจ .deb จากคลังสาธารณะอัตโนมัติ (หรือในวง LAN ห้องเรียน) พร้อมสร้าง Snapshot สำรองเครื่องก่อนอัปเดตทุกครั้ง ย้อนคืนสภาพเดิมได้ในไม่กี่วินาที" data-en="Update seamlessly via public OTA .deb packages or classroom LAN mirrors, backed by automatic Timeshift system restore snapshots.">
+            อัปเดตแพ็กเกจ .deb จากคลังสาธารณะอัตโนมัติ (หรือในวง LAN ห้องเรียน) พร้อมสร้าง Snapshot สำรองเครื่องก่อนอัปเดตทุกครั้ง ย้อนคืนสภาพเดิมได้ในไม่กี่วินาที
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Hub -->
+  <section id="downloads" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-th="ดาวน์โหลดรุ่นชุมชนฟรี (FREE COMMUNITY EDITIONS)" data-en="FREE COMMUNITY EDITIONS">ดาวน์โหลดรุ่นชุมชนฟรี (FREE COMMUNITY EDITIONS)</span>
+        <h2 data-th="เลือกเวอร์ชันที่เหมาะกับเครื่องของคุณ" data-en="Choose the Edition for Your Hardware">เลือกเวอร์ชันที่เหมาะกับเครื่องของคุณ</h2>
+        <p class="section-sub" data-th="รุ่น Community (Lite &amp; Modern) แจกฟรีถูกลิขสิทธิ์ 100% พร้อมเครื่องมือภาษาไทยและระบบอัปเดต OTA อัตโนมัติ" data-en="Community Editions (Lite &amp; Modern) are 100% free and legal, complete with Thai fonts, EasyMail, and automatic OTA updates.">
+          รุ่น Community (Lite &amp; Modern) แจกฟรีถูกลิขสิทธิ์ 100% พร้อมเครื่องมือภาษาไทยและระบบอัปเดต OTA อัตโนมัติ
+        </p>
+      </div>
+
+      <div class="cards-grid cols-2">
+        <div class="dl-card glass-panel">
+          <div class="dl-top">
+            <span class="arch-tag">amd64 (64-bit)</span>
+            <span class="size-tag">Recommended</span>
+          </div>
+          <h3>NB EasyOS Modern 64-bit</h3>
+          <p data-th="สำหรับ PC Desktop, Notebook และ Mini PC รุ่นใหม่ (RAM 4 GB ขึ้นไป) มาพร้อม Flatpak, การเร่งกราฟิกเต็มรูปแบบ, รองรับพิมพ์งานและ Local AI" data-en="For modern PCs, laptops &amp; Mini PCs (4+ GB RAM). Full hardware acceleration, printing, Flatpak, LINE PC, and Local AI readiness.">
+            สำหรับ PC Desktop, Notebook และ Mini PC รุ่นใหม่ (RAM 4 GB ขึ้นไป) มาพร้อม Flatpak, การเร่งกราฟิกเต็มรูปแบบ, รองรับพิมพ์งานและ Local AI
+          </p>
+          <a id="dl-modern-amd64" href="https://github.com/nunkunstudio-ux/nb-easyos-releases/releases" target="_blank" rel="noopener noreferrer" class="btn-primary-sm full-btn" data-th="⬇️ ดาวน์โหลด Modern 64-bit ISO" data-en="⬇️ Download Modern 64-bit ISO">⬇️ ดาวน์โหลด Modern 64-bit ISO</a>
+        </div>
+
+        <div class="dl-card glass-panel">
+          <div class="dl-top">
+            <span class="arch-tag">amd64 (64-bit)</span>
+            <span class="size-tag">Lightweight</span>
+          </div>
+          <h3>NB EasyOS Lite 64-bit</h3>
+          <p data-th="รุ่นเบาสบายสำหรับโน้ตบุ๊ก/PC 64-bit ที่ต้องการความเร็วสูงสุด (RAM 2–4 GB) มีเฉพาะชุดเครื่องมือหลัก EasyMail, EasyFiles, EasyNotes และเว็บแอป" data-en="Ultra-lightweight 64-bit build optimized for 2–4 GB RAM laptops and desktops needing maximum speed.">
+            รุ่นเบาสบายสำหรับโน้ตบุ๊ก/PC 64-bit ที่ต้องการความเร็วสูงสุด (RAM 2–4 GB) มีเฉพาะชุดเครื่องมือหลัก EasyMail, EasyFiles, EasyNotes และเว็บแอป
+          </p>
+          <a id="dl-lite-amd64" href="https://github.com/nunkunstudio-ux/nb-easyos-releases/releases" target="_blank" rel="noopener noreferrer" class="btn-primary-sm full-btn" data-th="⬇️ ดาวน์โหลด Lite 64-bit ISO" data-en="⬇️ Download Lite 64-bit ISO">⬇️ ดาวน์โหลด Lite 64-bit ISO</a>
+        </div>
+
+        <div class="dl-card glass-panel">
+          <div class="dl-top">
+            <span class="arch-tag tag-warn">i386 PAE (32-bit)</span>
+            <span class="size-tag">Legacy PC Rescue</span>
+          </div>
+          <h3>NB EasyOS Lite 32-bit</h3>
+          <p data-th="ชุบชีวิตคอมเก่าในบ้าน/โรงเรียน (Netbook Intel Atom, Core 2 Duo, RAM 2 GB) ที่ Windows ทอดทิ้งแล้ว กลับมาท่องเว็บและทำงานเอกสารได้ลื่น" data-en="Breathe new life into vintage 32-bit Intel Atom / Core 2 Duo netbooks and lab PCs left behind by modern OSes.">
+            ชุบชีวิตคอมเก่าในบ้าน/โรงเรียน (Netbook Intel Atom, Core 2 Duo, RAM 2 GB) ที่ Windows ทอดทิ้งแล้ว กลับมาท่องเว็บและทำงานเอกสารได้ลื่น
+          </p>
+          <a id="dl-lite-i386" href="https://github.com/nunkunstudio-ux/nb-easyos-releases/releases" target="_blank" rel="noopener noreferrer" class="btn-primary-sm full-btn" data-th="⬇️ ดาวน์โหลด Lite 32-bit ISO" data-en="⬇️ Download Lite 32-bit ISO">⬇️ ดาวน์โหลด Lite 32-bit ISO</a>
+        </div>
+
+        <div class="dl-card glass-panel">
+          <div class="dl-top">
+            <span class="arch-tag tag-green">OTA Package (.deb)</span>
+            <span id="ota-ver-tag" class="size-tag">v1.0.4 (~1.2 MB)</span>
+          </div>
+          <h3 data-th="อัปเดตสำหรับเครื่องที่ลงแล้ว" data-en="OTA Update for Installed Systems">อัปเดตสำหรับเครื่องที่ลงแล้ว</h3>
+          <p data-th="แพ็กเกจ .deb รวมครบทุกฟีเจอร์และแก้บั๊กสำหรับเครื่องที่ลง EasyOS / NB EasyOS อยู่แล้ว อัปเดตทับได้ทันทีข้อมูลและอีเมลอยู่ครบ 100%" data-en="Cumulative .deb bundle for both 32-bit &amp; 64-bit installed machines. Updates seamlessly while keeping all files &amp; EasyMail intact.">
+            แพ็กเกจ .deb รวมครบทุกฟีเจอร์และแก้บั๊กสำหรับเครื่องที่ลง EasyOS / NB EasyOS อยู่แล้ว อัปเดตทับได้ทันทีข้อมูลและอีเมลอยู่ครบ 100%
+          </p>
+          <div class="ota-actions">
+            <a id="dl-ota-deb" href="https://github.com/nunkunstudio-ux/nb-easyos-releases/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-primary-sm" data-th="⬇️ ดาวน์โหลด .deb ล่าสุด" data-en="⬇️ Download Latest .deb">⬇️ ดาวน์โหลด .deb ล่าสุด</a>
+            <code>sudo easyos-update</code>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Live USB Guide -->
+      <div class="guide-box glass-panel">
+        <div class="guide-head">
+          <h3 data-th="💿 วิธีสร้างตัวติดตั้ง Live USB และลงเครื่องใน 3 ขั้นตอน (ไม่ใช้ Terminal)" data-en="💿 How to Create a Live USB &amp; Install in 3 Steps (Zero Terminal)">💿 วิธีสร้างตัวติดตั้ง Live USB และลงเครื่องใน 3 ขั้นตอน (ไม่ใช้ Terminal)</h3>
+          <div class="guide-tabs" role="tablist">
+            <button type="button" class="guide-tab active" data-guide="rufus">Rufus (Windows)</button>
+            <button type="button" class="guide-tab" data-guide="ventoy" data-th="Ventoy (แนะนำ)">Ventoy (แนะนำ)</button>
+            <button type="button" class="guide-tab" data-guide="install" data-th="การติดตั้งลงเครื่อง">การติดตั้งลงเครื่อง</button>
+          </div>
+        </div>
+        <div id="guide-content" class="guide-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Easy PWA Suite -->
+  <section id="easy-suite" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-th="ใช้งานได้ทันทีบน Windows • macOS • iPad • NB EasyOS" data-en="WORKS ON WINDOWS • MACOS • IPAD • NB EASYOS">ใช้งานได้ทันทีบน Windows • macOS • iPad • NB EasyOS</span>
+        <h2 data-th="ชุดเว็บแอปอัจฉริยะ Easy PWA Suite (NB Studio)" data-en="Easy PWA Cloud &amp; AI Suite by NB Studio">ชุดเว็บแอปอัจฉริยะ Easy PWA Suite (NB Studio)</h2>
+        <p class="section-sub" data-th="คลิกทดลองใช้งานผ่านเบราว์เซอร์ได้ทันที หรือติดตั้งลงหน้าจอเป็น PWA บน NB EasyOS และอุปกรณ์ทุกแพลตฟอร์ม" data-en="Launch directly in your browser from any OS, or run integrated inside NB EasyOS.">
+          คลิกทดลองใช้งานผ่านเบราว์เซอร์ได้ทันที หรือติดตั้งลงหน้าจอเป็น PWA บน NB EasyOS และอุปกรณ์ทุกแพลตฟอร์ม
+        </p>
+      </div>
+
+      <div class="suite-grid">
+        <a class="suite-card glass-panel" href="https://easydocs-lovat.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">📝</span>
+          <div><strong>EasyDocs</strong><small data-th="สร้างและจัดรูปเอกสารออนไลน์" data-en="Smart online document editor">สร้างและจัดรูปเอกสารออนไลน์</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easyslides-pi.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">🎞️</span>
+          <div><strong>EasySlides</strong><small data-th="ออกแบบสไลด์สอนและนำเสนอ" data-en="Presentation &amp; lecture slides">ออกแบบสไลด์สอนและนำเสนอ</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easyclips-lovat.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">🎬</span>
+          <div><strong>EasyClips</strong><small data-th="ตัดต่อและจัดการคลิปบนเว็บ" data-en="Web-based video clip studio">ตัดต่อและจัดการคลิปบนเว็บ</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easyclass-virid.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">🎓</span>
+          <div><strong>EasyClass</strong><small data-th="จัดการห้องเรียนออนไลน์" data-en="Online classroom management">จัดการห้องเรียนออนไลน์</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easyart-mu.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">🎨</span>
+          <div><strong>EasyArt</strong><small data-th="วาดภาพ กราฟิก และแต่งรูป" data-en="Digital drawing &amp; photo studio">วาดภาพ กราฟิก และแต่งรูป</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easydiagram.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">🧩</span>
+          <div><strong>EasyDiagram</strong><small data-th="สร้างผังงาน &amp; Mind Map" data-en="Flowcharts &amp; mind mapping">สร้างผังงาน &amp; Mind Map</small></div>
+        </a>
+        <a class="suite-card glass-panel" href="https://easyexam-nine.vercel.app" target="_blank" rel="noopener noreferrer">
+          <span class="suite-ico">✅</span>
+          <div><strong>EasyExam</strong><small data-th="ออกข้อสอบ AI &amp; คุมห้องสอบ" data-en="AI exam builder &amp; test room">ออกข้อสอบ AI &amp; คุมห้องสอบ</small></div>
+        </a>
+        <div class="suite-card glass-panel suite-built">
+          <span class="suite-ico">🎙️</span>
+          <div><strong>EasyLecture Studio</strong><small data-th="ถอดเสียงบรรยาย + สรุป + สไลด์ (ใน NB EasyOS)" data-en="Lecture voice-to-slides (Built-in OS)">ถอดเสียงบรรยาย + สรุป + สไลด์ (ใน NB EasyOS)</small></div>
+        </div>
+        <div class="suite-card glass-panel suite-built">
+          <span class="suite-ico">✍️</span>
+          <div><strong>EasyDocs AI Co-Author</strong><small data-th="ขัดเกลาภาษาวิชาการ + APA/IEEE (ใน NB EasyOS)" data-en="Academic polish + APA/IEEE (Built-in OS)">ขัดเกลาภาษาวิชาการ + APA/IEEE (ใน NB EasyOS)</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial / OEM / Classroom -->
+  <section id="commercial" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-th="โซลูชันองค์กร • สถานศึกษา • เครื่อง OEM พร้อมใช้" data-en="CLASSROOMS • ENTERPRISE • TURNKEY OEM HARDWARE">โซลูชันองค์กร • สถานศึกษา • เครื่อง OEM พร้อมใช้</span>
+        <h2 data-th="พร้อมใช้งานระดับโรงเรียนและบริษัท — ประหยัดค่าลิขสิทธิ์หลักหมื่นต่อเครื่อง" data-en="Ready for Schools &amp; Businesses — Zero OS License Overhead">พร้อมใช้งานระดับโรงเรียนและบริษัท — ประหยัดค่าลิขสิทธิ์หลักหมื่นต่อเครื่อง</h2>
+      </div>
+
+      <div class="cards-grid cols-3">
+        <div class="tier-card glass-panel">
+          <div class="tier-name" data-th="รุ่นชุมชน (Community)" data-en="Community Edition">รุ่นชุมชน (Community)</div>
+          <div class="tier-price" data-th="ฟรีตลอดชีพ" data-en="Free Forever">ฟรีตลอดชีพ</div>
+          <ul>
+            <li data-th="✓ Lite 32/64-bit &amp; Modern 64-bit" data-en="✓ Lite 32/64-bit &amp; Modern 64-bit">✓ Lite 32/64-bit &amp; Modern 64-bit</li>
+            <li data-th="✓ EasyMail, EasyFiles, EasyNotes, EasyAI" data-en="✓ EasyMail, EasyFiles, EasyNotes, EasyAI">✓ EasyMail, EasyFiles, EasyNotes, EasyAI</li>
+            <li data-th="✓ Senior Mode + App Store 1 คลิก" data-en="✓ Senior Mode + 1-Click App Store">✓ Senior Mode + App Store 1 คลิก</li>
+            <li data-th="✓ อัปเดต OTA สาธารณะฟรี" data-en="✓ Free Public OTA Updates">✓ อัปเดต OTA สาธารณะฟรี</li>
+          </ul>
+          <a href="#downloads" class="btn-secondary full-btn" data-th="ดาวน์โหลดใช้งาน" data-en="Download Now">ดาวน์โหลดใช้งาน</a>
+        </div>
+
+        <div class="tier-card tier-featured glass-panel">
+          <div class="tier-badge" data-th="ยอดนิยมสำหรับโรงเรียน" data-en="Best for Schools">ยอดนิยมสำหรับโรงเรียน</div>
+          <div class="tier-name" data-th="แพ็กเกจห้องเรียน (Classroom)" data-en="Classroom Turnkey">แพ็กเกจห้องเรียน (Classroom)</div>
+          <div class="tier-price" data-th="องค์กร / รายห้องแล็บ" data-en="Custom Lab Quote">องค์กร / รายห้องแล็บ</div>
+          <ul>
+            <li data-th="✓ NB EasyOS Classroom + EasyFreeze" data-en="✓ NB EasyOS Classroom + EasyFreeze">✓ NB EasyOS Classroom + EasyFreeze</li>
+            <li data-th="✓ โหมดห้องสอบ Kiosk &amp; LAN Hub" data-en="✓ Kiosk Exam Lock &amp; LAN Hub">✓ โหมดห้องสอบ Kiosk &amp; LAN Hub</li>
+            <li data-th="✓ PXE Netboot ลง 20–40 เครื่องพร้อมกัน" data-en="✓ PXE Netboot Mass Deployment">✓ PXE Netboot ลง 20–40 เครื่องพร้อมกัน</li>
+            <li data-th="✓ อบรมการใช้งาน &amp; ดูแลระบบรายปี" data-en="✓ Training &amp; Annual Support">✓ อบรมการใช้งาน &amp; ดูแลระบบรายปี</li>
+          </ul>
+          <button type="button" class="btn-primary full-btn open-contact-btn" data-topic="Classroom Turnkey" data-th="ขอใบเสนอราคา / ติดต่อนำร่อง" data-en="Request Pilot / Quote">ขอใบเสนอราคา / ติดต่อนำร่อง</button>
+        </div>
+
+        <div class="tier-card glass-panel">
+          <div class="tier-name" data-th="เครื่องพร้อมใช้ NB EasyOS Box (OEM)" data-en="NB EasyOS Box (OEM Hardware)">เครื่องพร้อมใช้ NB EasyOS Box (OEM)</div>
+          <div class="tier-price" data-th="เริ่มต้น ~8,900 บ." data-en="From ~8,900 THB">เริ่มต้น ~8,900 บ.</div>
+          <ul>
+            <li data-th="✓ Mini PC แท้ประกันศูนย์ไทย (NUC / DeskMini X600)" data-en="✓ Official Thai-Warranty Mini PC (NUC / DeskMini X600)">✓ Mini PC แท้ประกันศูนย์ไทย (NUC / DeskMini X600)</li>
+            <li data-th="✓ รุ่น AI Pro รัน Ollama ออฟไลน์ 100% บน DDR5 32GB" data-en="✓ AI Pro: 100% Offline Ollama on DDR5 32GB">✓ รุ่น AI Pro รัน Ollama ออฟไลน์ 100% บน DDR5 32GB</li>
+            <li data-th="✓ เปิดกล่อง OOBE พร้อมชื่อบริษัท/โรงเรียน" data-en="✓ Custom First-Boot OOBE Branding">✓ เปิดกล่อง OOBE พร้อมชื่อบริษัท/โรงเรียน</li>
+            <li data-th="✓ ประหยัดค่าลิขสิทธิ์ Windows/Office ~10,000 บ." data-en="✓ Save ~10,000 THB/unit vs Windows+Office">✓ ประหยัดค่าลิขสิทธิ์ Windows/Office ~10,000 บ.</li>
+          </ul>
+          <button type="button" class="btn-secondary full-btn open-contact-btn" data-topic="NB EasyOS Box OEM" data-th="สอบถามสเปกเครื่อง OEM" data-en="Inquire OEM Hardware">สอบถามสเปกเครื่อง OEM</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open-Source Credits & Footer -->
+  <footer id="credits" class="footer">
+    <div class="container">
+      <div class="credits-banner glass-panel">
+        <div>
+          <h3 data-th="📜 การให้เครดิต Open-Source &amp; Linux (GPL/FOSS Transparency)" data-en="📜 Open-Source &amp; Linux Attribution (GPL/FOSS Transparency)">📜 การให้เครดิต Open-Source &amp; Linux (GPL/FOSS Transparency)</h3>
+          <p data-th="NB EasyOS พัฒนาต่อยอดบนระบบนิเวศ Debian GNU/Linux 12 (Bookworm), Linux Kernel (GPLv2), XFCE Desktop, GRUB2, Plymouth, LightDM, Calamares, GParted, PipeWire, Chromium, Firefox ESR, Flatpak, Bottles/Wine และชุมชนซอฟต์แวร์เสรี" data-en="NB EasyOS is built atop Debian GNU/Linux 12 (Bookworm), Linux Kernel (GPLv2), XFCE, GRUB2, Plymouth, LightDM, Calamares, GParted, PipeWire, Chromium, Firefox ESR, Flatpak, Bottles/Wine, and the global FOSS community.">
+            NB EasyOS พัฒนาต่อยอดบนระบบนิเวศ Debian GNU/Linux 12 (Bookworm), Linux Kernel (GPLv2), XFCE Desktop, GRUB2, Plymouth, LightDM, Calamares, GParted, PipeWire, Chromium, Firefox ESR, Flatpak, Bottles/Wine และชุมชนซอฟต์แวร์เสรี
+          </p>
+        </div>
+        <div class="credits-actions">
+          <button type="button" id="open-credits-btn" class="btn-secondary" data-th="ดูรายละเอียดเครดิต &amp; GPL" data-en="View Full Credits &amp; GPL">ดูรายละเอียดเครดิต &amp; GPL</button>
+          <a href="https://www.debian.org/source/" target="_blank" rel="noopener noreferrer" class="btn-ghost" data-th="ซอร์สต้นทาง Debian ↗" data-en="Debian Sources ↗">ซอร์สต้นทาง Debian ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="NB EasyOS" width="28" height="28">
+          <span>@2026 Designed &amp; Developed by <strong>NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)</strong></span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/nunkunstudio-ux/nb-easyos-releases" target="_blank" rel="noopener noreferrer">Public Releases</a>
+          <a href="https://github.com/nunkunstudio-ux/nb-easyos-releases/blob/main/OPEN_SOURCE_CREDITS.md" target="_blank" rel="noopener noreferrer">OPEN_SOURCE_CREDITS.md</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full Credits Modal -->
+  <div id="credits-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box glass-panel">
+      <div class="modal-head">
+        <h3 data-th="📜 รายละเอียดลิขสิทธิ์และเครดิตซอฟต์แวร์โอเพนซอร์ส" data-en="📜 Open-Source Credits &amp; Licensing">📜 รายละเอียดลิขสิทธิ์และเครดิตซอฟต์แวร์โอเพนซอร์ส</h3>
+        <button type="button" id="close-credits-btn" class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>1. Upstream Free &amp; Open-Source Software:</strong></p>
+        <ul>
+          <li><strong>Debian GNU/Linux 12 (Bookworm)</strong> — Base system &amp; APT infrastructure (<code>https://www.debian.org/source/</code>)</li>
+          <li><strong>Linux Kernel</strong> (GNU GPLv2) • <strong>XFCE Desktop</strong> (GPLv2/LGPL) • <strong>GRUB2 / LightDM</strong> (GPLv3)</li>
+          <li><strong>Calamares Installer</strong> (GPLv3+) • <strong>GParted / e2fsprogs / exfatprogs / ntfs-3g</strong> (GPLv2+)</li>
+          <li><strong>PipeWire / WirePlumber</strong> (MIT/LGPL) • <strong>Chromium / Firefox ESR</strong> (BSD/MPL-2.0)</li>
+          <li><strong>Flatpak / Bottles / Wine</strong> (LGPL/GPL) • <strong>Ollama</strong> (MIT) • <strong>Noto &amp; TLWG Thai Fonts</strong> (SIL OFL)</li>
+        </ul>
+        <p style="margin-top:12px;"><strong>2. NB Studio Original Works:</strong></p>
+        <p>ชื่อผลิตภัณฑ์และโลโก้ <strong>NB EasyOS</strong>, ภาพวาดสีน้ำ, สคริปต์จัดการระบบ/ติดตั้งเฉพาะทาง, <strong>EasyMail</strong> และชุด <strong>Easy PWA Suite</strong> เป็นผลงานสร้างสรรค์และลิขสิทธิ์ของ <strong>NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact / Pilot Modal -->
+  <div id="contact-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box glass-panel">
+      <div class="modal-head">
+        <h3 id="contact-title" data-th="🤝 ติดต่อโครงการนำร่อง / สั่งซื้อเครื่อง OEM" data-en="🤝 Pilot Project &amp; OEM Inquiry">🤝 ติดต่อโครงการนำร่อง / สั่งซื้อเครื่อง OEM</h3>
+        <button type="button" id="close-contact-btn" class="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p data-th="กรุณาระบุข้อมูลเบื้องต้นเพื่อเตรียมใบเสนอราคาหรือประสานงานติดตั้งนำร่องกับทีม NB Studio:" data-en="Prepare your inquiry details for NB Studio pilot deployment or OEM hardware:"></p>
+        <div class="contact-card">
+          <div><strong>องค์กร / ผู้พัฒนา:</strong> NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)</div>
+          <div><strong>หัวข้อที่สนใจ:</strong> <span id="contact-topic-val">Classroom Turnkey</span></div>
+          <div><strong>ช่องทางคลังสาธารณะ:</strong> <a href="https://github.com/nunkunstudio-ux/nb-easyos-releases/issues" target="_blank" rel="noopener noreferrer">github.com/nunkunstudio-ux/nb-easyos-releases</a></div>
+        </div>
+        <p style="margin-top:12px;font-size:13px;opacity:0.85;" data-th="* สามารถปรับแก้ไฟล์ website/index.html เพื่อใส่ Line Official (@...) หรืออีเมลรับใบเสนอราคาของคุณโดยตรงก่อน Deploy ขึ้น Vercel ได้เลยครับ" data-en="* Customize website/index.html with your Line Official ID or business email before deploying to Vercel."></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

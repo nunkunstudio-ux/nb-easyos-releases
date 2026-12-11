@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="badgeBg" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="48%" stop-color="#11255a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="0.28" cy="0.22" r="0.65">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="botGlow" cx="0.78" cy="0.78" r="0.58">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonGrad" gradientUnits="userSpaceOnUse" x1="40" y1="138" x2="214" y2="58">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="80%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="ribbonSoft" gradientUnits="userSpaceOnUse" x1="50" y1="130" x2="205" y2="70">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="nbGrad" gradientUnits="userSpaceOnUse" x1="58" y1="58" x2="195" y2="132">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="wordNb" gradientUnits="userSpaceOnUse" x1="45" y1="196" x2="110" y2="196">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.44"/>
+      <stop offset="45%" stop-color="#7dd3fc" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Container -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#badgeBg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#topGlow)"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#botGlow)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="52.5" fill="none" stroke="url(#rimGrad)" stroke-width="2.5"/>
+
+  <!-- Subtle Orbit Ring Behind Emblem -->
+  <ellipse cx="128" cy="96" rx="76" ry="38" transform="rotate(-18 128 96)" fill="none" stroke="url(#ribbonSoft)" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Artistic Interlocking NB Monogram Emblem -->
+  <g fill="none" stroke="url(#nbGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Stylized N -->
+    <path d="M 62 126 L 62 66 C 62 60, 68 58, 72 64 L 106 120 C 110 126, 116 124, 116 118 L 116 62"/>
+    <!-- Stylized B (single continuous path so stem + bowls always render cleanly) -->
+    <path d="M 136 126 L 136 62 L 168 62 C 184 62, 190 74, 185 84 C 181 91, 170 94, 156 94 L 136 94 M 156 94 L 170 94 C 188 94, 195 107, 189 118 C 184 126, 170 126, 136 126"/>
+  </g>
+
+  <!-- Flowing Cyan-Gold Aurora Brushstroke Ribbon -->
+  <path d="M 42 120 C 74 144, 126 140, 166 112 C 190 95, 206 76, 214 56 C 204 80, 186 103, 160 120 C 122 145, 74 150, 42 120 Z" fill="url(#ribbonGrad)"/>
+  <path d="M 48 116 C 82 138, 132 132, 172 104 C 192 90, 204 74, 212 58" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- 4-Point Sparkles -->
+  <path d="M 206 52 L 209 59 L 216 62 L 209 65 L 206 72 L 203 65 L 196 62 L 203 59 Z" fill="#fef08a"/>
+  <path d="M 52 52 L 54 56 L 58 58 L 54 60 L 52 64 L 50 60 L 46 58 L 50 56 Z" fill="#7dd3fc" fill-opacity="0.9"/>
+  <circle cx="192" cy="142" r="2.8" fill="#67e8f9" fill-opacity="0.85"/>
+
+  <!-- Soft Divider Accent -->
+  <rect x="58" y="156" width="140" height="2.4" rx="1.2" fill="url(#ribbonGrad)" fill-opacity="0.72"/>
+
+  <!-- Artistic Wordmark: NB EasyOS -->
+  <text x="68" y="195" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="30" font-weight="800" fill="url(#wordNb)">NB</text>
+  <text x="154" y="195" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#ffffff">EasyOS</text>
+  <text x="128" y="218" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" fill="#bae6fd" fill-opacity="0.84">NB STUDIO</text>
+</svg>
