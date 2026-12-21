@@ -2,13 +2,13 @@
   var PUBLIC_REPO = 'nunkunstudio-ux/nb-easyos-releases';
   var GUIDE_HTML = {
     th: {
-      rufus: '<ol><li>ดาวน์โหลดไฟล์ <strong>NB EasyOS ISO</strong> รุ่นที่เหมาะกับเครื่องคุณ และเปิดโปรแกรม <strong>Rufus</strong> บน Windows</li><li>เสียบแฟลชไดรฟ์ (4 GB ขึ้นไป — ข้อมูลเดิมในแฟลชไดรฟ์จะถูกล้าง) → กด <strong>SELECT</strong> เลือกไฟล์ <code>.iso</code></li><li>กด <strong>START</strong> (เลือก Write in ISO/DD mode ตามค่าแนะนำ) รอจนเสร็จ แล้วนำไปเสียบบูตเครื่องเป้าหมาย (กด F12/F10/Esc เลือก USB)</li></ol>',
-      ventoy: '<ol><li>ติดตั้ง <strong>Ventoy</strong> ลงในแฟลชไดรฟ์เพียงครั้งเดียว (ใช้ได้ทั้ง 64-bit, 32-bit และ Windows ISO หลายไฟล์ในแท่งเดียว)</li><li>ก๊อปปี้ไฟล์ <code>nb-easyos-*.iso</code> ไปวางในแฟลชไดรฟ์ได้เลยเหมือนวางไฟล์ปกติ</li><li>เสียบบูตเครื่องเป้าหมายแล้วเลือกชื่อไฟล์ NB EasyOS จากเมนู Ventoy ได้ทันที</li></ol>',
+      rufus: '<ol><li>ดาวน์โหลดไฟล์ <strong>NB EasyOS ISO</strong> รุ่นที่เหมาะกับเครื่องคุณ และเปิดโปรแกรม <strong>Rufus</strong> บน Windows (หรือใช้ <strong>NB EasyOS USB Creator</strong> บน NB EasyOS / <strong>balenaEtcher</strong> บน Mac)</li><li>เสียบแฟลชไดรฟ์ (4 GB ขึ้นไป — ข้อมูลเดิมในแฟลชไดรฟ์จะถูกล้าง) → กด <strong>SELECT</strong> เลือกไฟล์ <code>.iso</code></li><li>กด <strong>START</strong> (สำหรับ Intel MacBook ให้เลือกโหมด <strong>DD Image mode</strong>) รอจนเสร็จ แล้วนำไปเสียบบูตเครื่องเป้าหมาย (PC กด F12/F10/Esc • Mac กด Option ค้าง)</li></ol>',
+      ventoy: '<ol><li>ติดตั้ง <strong>Ventoy</strong> ลงในแฟลชไดรฟ์เพียงครั้งเดียว (เหมาะกับ PC ทั่วไปที่มีทั้ง 64-bit และ 32-bit <em>หมายเหตุ: สำหรับ Intel MacBook แนะนำให้ใช้ <strong>NB EasyOS USB Creator / balenaEtcher / DD Mode</strong> แทน Ventoy</em>)</li><li>ก๊อปปี้ไฟล์ <code>nb-easyos-*.iso</code> ไปวางในแฟลชไดรฟ์ได้เลยเหมือนวางไฟล์ปกติ</li><li>เสียบบูตเครื่องเป้าหมายแล้วเลือกชื่อไฟล์ NB EasyOS จากเมนู Ventoy ได้ทันที</li></ol>',
       install: '<ol><li>เมื่อบูตเข้าสู่หน้าจอ <strong>NB EasyOS Live USB</strong> จะพบหน้าต่างแนะนำภาษาไทยอัตโนมัติ (หรือคลิก <strong>Install NB EasyOS</strong>)</li><li>เลือกภาษา, เขตเวลา (Asia/Bangkok), และเลือก <strong>ลบดิสก์ทั้งหมด (Erase disk)</strong> หรือแบ่งพาร์ทิชัน</li><li>ตั้งชื่อผู้ใช้/รหัสผ่านแล้วกด <strong>Install</strong> — ไม่ต้องใช้ Terminal หรือต่ออินเทอร์เน็ตระหว่างติดตั้งครับ</li></ol>'
     },
     en: {
-      rufus: '<ol><li>Download your preferred <strong>NB EasyOS ISO</strong> and launch <strong>Rufus</strong> on Windows.</li><li>Insert a USB flash drive (4+ GB) → click <strong>SELECT</strong> and choose the <code>.iso</code> file.</li><li>Click <strong>START</strong>, wait for completion, then boot your target PC from USB (F12/F10/Esc boot menu).</li></ol>',
-      ventoy: '<ol><li>Flash <strong>Ventoy</strong> onto a USB drive once (supports holding multiple 32-bit, 64-bit &amp; utility ISOs).</li><li>Copy <code>nb-easyos-*.iso</code> directly onto the USB drive like a regular file.</li><li>Boot the target machine and select NB EasyOS from the Ventoy menu.</li></ol>',
+      rufus: '<ol><li>Download your preferred <strong>NB EasyOS ISO</strong> and launch <strong>Rufus</strong> on Windows (or <strong>NB EasyOS USB Creator</strong> / <strong>balenaEtcher</strong> on Mac).</li><li>Insert a USB flash drive (4+ GB) → click <strong>SELECT</strong> and choose the <code>.iso</code> file.</li><li>Click <strong>START</strong> (use <strong>DD Image mode</strong> for Intel MacBooks), wait for completion, then boot your target PC/Mac from USB (F12/F10/Esc or hold Option on Mac).</li></ol>',
+      ventoy: '<ol><li>Flash <strong>Ventoy</strong> onto a USB drive once (great for PCs holding multiple 32-bit &amp; 64-bit ISOs; <em>note: for Intel MacBooks, use <strong>NB EasyOS USB Creator / balenaEtcher / DD Mode</strong> instead</em>).</li><li>Copy <code>nb-easyos-*.iso</code> directly onto the USB drive like a regular file.</li><li>Boot the target machine and select NB EasyOS from the Ventoy menu.</li></ol>',
       install: '<ol><li>Boot into the <strong>NB EasyOS Live USB</strong> session and click <strong>Install NB EasyOS</strong>.</li><li>Select language, timezone, and choose <strong>Erase disk</strong> (or custom partitions) in Calamares.</li><li>Create your user account and click <strong>Install</strong> — 100% offline with zero Terminal commands.</li></ol>'
     }
   };
@@ -128,6 +128,8 @@
         }
         if (otaTag) otaTag.textContent = latestOta.tag + ' (' + (latestOta.sizeKB / 1024).toFixed(1) + ' MB)';
         if (otaBtn) otaBtn.href = latestOta.url;
+        var legacyCmd = document.getElementById('legacy-ota-cmd');
+        if (legacyCmd && latestOta.url) legacyCmd.textContent = 'sudo easyos-update --url ' + latestOta.url;
       }
       if (isoAssets.modern && document.getElementById('dl-modern-amd64')) document.getElementById('dl-modern-amd64').href = isoAssets.modern;
       if (isoAssets.lite64 && document.getElementById('dl-lite-amd64')) document.getElementById('dl-lite-amd64').href = isoAssets.lite64;

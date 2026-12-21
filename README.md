@@ -1,9 +1,10 @@
 # NB EasyOS — Official Public Releases & Launch Site (Community Edition)
 
-**@2026 Designed & Developed by NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)**  
+**@2026 Designed & Developed by NB Studio (รศ.ดร.นันทะ บุตรน้อย / Assoc. Prof. Dr. Nunta Bootnoi)**  
 🌐 **Landing Page:** https://nunkunstudio-ux.github.io/nb-easyos-releases/  
 📦 **OTA Releases:** https://github.com/nunkunstudio-ux/nb-easyos-releases/releases  
-✉️ **Official Contact:** `nunkun.studio@gmail.com` • `nunta@lpru.ac.th` • `nunta2015@icloud.com`
+✉️ **Official Contact:** `nunkun.studio@gmail.com` • `nunta2015@icloud.com`
+☕ **Support Development:** https://ko-fi.com/nbeasyos
 
 ---
 
@@ -11,7 +12,7 @@
 
 คลังนี้เผยแพร่ **NB EasyOS Community Edition (Free 100%)** สำหรับผู้ใช้งานทั่วไป:
 1. **Free Community ISOs:** รุ่น `Lite (32-bit i386 / 64-bit amd64)` และ `Modern (64-bit amd64)`
-2. **Public Community OTA (`easyos-desktop_*_all.deb`):** แพ็กเกจอัปเดตสำหรับเครื่องที่ติดตั้งรุ่น Community อยู่แล้ว *(เครื่องมือเชิงพาณิชย์ Classroom Control Center / EasyFreeze / PXE Mass Deploy / OEM Factory Provisioning ถูกแยกออกจากรุ่นสาธารณะและจัดจำหน่ายเฉพาะองค์กร/สถานศึกษา/เครื่อง NB EasyOS Box)*
+2. **Public Community OTA (`easyos-desktop_*_all.deb`):** แพ็กเกจอัปเดตสำหรับเครื่องที่ติดตั้งรุ่น Community อยู่แล้ว *(สำหรับโรงเรียน สถานศึกษา และหน่วยงานที่สนใจใช้งาน Classroom / EasyFreeze สามารถติดต่อขอคำปรึกษาการติดตั้งระบบได้โดยตรงจากผู้พัฒนา)*
 
 ---
 

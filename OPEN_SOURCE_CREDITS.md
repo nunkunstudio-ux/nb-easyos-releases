@@ -2,7 +2,7 @@
 
 **@2026 NB Studio (Assoc. Prof. Dr. Nunta Bootnoi)**  
 Public Release Hub: https://github.com/nunkunstudio-ux/nb-easyos-releases  
-Official Contact: `nunkun.studio@gmail.com` • `nunta@lpru.ac.th` • `nunta2015@icloud.com`
+Official Contact: `nunkun.studio@gmail.com` • `nunta2015@icloud.com` • https://ko-fi.com/nbeasyos
 
 NB EasyOS is an AI-native desktop operating system distribution built atop the **Debian GNU/Linux** ecosystem and free/open-source software (FOSS). We gratefully acknowledge the upstream projects and maintainers whose work makes this distribution possible.
 
@@ -24,7 +24,9 @@ NB EasyOS is an AI-native desktop operating system distribution built atop the *
 | **Flatpak & Bottles & Wine** | Sandboxed desktop runtime & Windows compatibility layer | LGPLv2.1+ / GPLv3 / LGPLv2.1 |
 | **Ollama** *(optional user-installed in App Store)* | Local offline LLM runtime | MIT License |
 | **Node.js, Python 3, GTK3, PyCairo, PangoCairo** | System services & GUI toolkit | MIT / PSF / LGPLv2.1 |
-| **Noto, Liberation2, Crosextra, Thai TLWG, Sipa Arundina Fonts** | Thai & multilingual typography | SIL OFL 1.1 / Apache-2.0 / GPL |
+| **Sarabun (Cadson Demak / Google Fonts), Noto, Liberation2, Crosextra, Thai TLWG (incl. Laksaman), Sipa Arundina Fonts** | Thai official & multilingual document typography | SIL OFL 1.1 / Apache-2.0 / GPL |
+| **CUPS, Epson ESC/P-R (`printer-driver-escpr`), Gutenprint, Brother `brlaser`, HPLIP** | Printing & Thai printer drivers | Apache-2.0 / GPLv2+ / MIT |
+| **PC/SC Lite (`pcscd`, `libccid`, `pcsc-tools`)** | USB Smart Card reader middleware (Thai ID Card compatible) | BSD-3-Clause / LGPLv2.1+ |
 
 ---
 
